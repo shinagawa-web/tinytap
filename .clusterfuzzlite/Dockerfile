@@ -1,4 +1,4 @@
-FROM gcr.io/oss-fuzz-base/base-builder-go@sha256:09aa2a034d12b1300ceb22e8b5daadce1d20d6d781cfa76513116c14a337cda4
+FROM gcr.io/oss-fuzz-base/base-builder-go@sha256:bfce035044bd29dc550fd2a35dce722f6db806404e317bb395799f2ec67a04ed
 
 COPY . $SRC/tinytap
 WORKDIR $SRC/tinytap
